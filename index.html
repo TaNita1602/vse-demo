@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ВСЕ - система торговых электронных площадок</title>
+<meta name="description" content="Загрузим и разместим каталоги вашей продукции на всех 20+ специализированных электронных торговых площадках. Единый промышленный российский интегратор производителей и поставщиков. Мы работаем - вы отдыхаете.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="ВСЕ">
+<meta property="og:title" content="ВСЕ - ваш каталог на всех 20+ промышленных площадках">
+<meta property="og:description" content="Единый промышленный российский интегратор: загрузили каталог один раз - мы разместили его на всех специализированных площадках. Заявки приходят в одно окно.">
+<meta property="og:url" content="{{адрес сайта}}">
+<meta property="og:image" content="{{адрес сайта}}/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="assets/hero-m.webp" media="(max-width: 860px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/hero.webp" media="(min-width: 861px)" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@500;600;700&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%274%27 y=%274%27 width=%2724%27 height=%2724%27 rx=%274%27 fill=%27%23ece9e2%27 stroke=%27%2323272e%27 stroke-width=%272%27/%3E%3Crect x=%274%27 y=%2714%27 width=%2724%27 height=%274%27 fill=%27%23d9541e%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vibe.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"ВСЕ - система торговых электронных площадок","description":"Единый промышленный российский интегратор производителей и поставщиков: размещение каталогов продукции на 20+ специализированных электронных торговых площадках.","url":"{{адрес сайта}}","image":"{{адрес сайта}}/assets/og.jpg","areaServed":"RU"}
+</script>
+<style>
+  /* ---- тема: чертёжная бумага, графит, один оранжевый маркер ------- */
+  .v-page {
+    --v-canvas: #e7e4dc; --v-surface: #f4f2ec;
+    --v-ink: #23272e; --v-ink-soft: #5d636d;
+    --v-accent: #d9541e; --v-accent-ink: #fdf9f3;
+    --v-font-display: "Geologica", "Arial", system-ui, sans-serif;
+    --v-font-text: "Golos Text", "Segoe UI", system-ui, sans-serif;
+    --v-shadow-color: 35 39 46;
+    --v-radius: 10px;
+  }
+
+  /* ---- шапка -------------------------------------------------------- */
+  .bar { position: absolute; inset: 0 0 auto 0; z-index: 30; display: flex; align-items: center; justify-content: space-between; padding: var(--v-4) var(--v-gutter); color: #f2efe9; }
+  .bar::before { content: ""; position: absolute; inset: 0; background: linear-gradient(rgb(12 14 17 / .55), transparent); pointer-events: none; }
+  .bar > * { position: relative; }
+  .bar__mark { font-family: var(--v-font-display); font-weight: 700; font-size: var(--v-t-lg); letter-spacing: .12em; text-decoration: none; }
+  .bar__mark small { display: block; font-family: var(--v-font-text); font-weight: 500; font-size: var(--v-t-xs); letter-spacing: .02em; color: rgb(242 239 233 / .7); margin-top: .1em; }
+  .bar__note { font-size: var(--v-t-sm); color: rgb(242 239 233 / .75); }
+
+  /* ---- демо-плашка ---------------------------------------------------- */
+  .demo-for { display: inline-flex; align-items: center; gap: .7em; margin-bottom: var(--v-4); padding: .55em 1.1em; background: rgb(242 239 233 / .12); border: 1px solid rgb(242 239 233 / .28); border-radius: 999px; font-size: var(--v-t-xs); letter-spacing: .02em; color: #f2efe9; backdrop-filter: blur(4px); }
+  .demo-for::before { content: ""; flex: none; width: .6em; height: .6em; background: var(--v-accent); border-radius: 50%; }
+  .demo-for b { font-weight: 600; }
+
+  /* ---- hero ---------------------------------------------------------- */
+  .v-copy, .v-copy .v-display { color: #f2efe9; }
+  .hero-tag { display: inline-block; font-size: var(--v-t-xs); font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: rgb(242 239 233 / .78); border: 1px solid rgb(242 239 233 / .3); border-radius: 999px; padding: .5em 1.1em; margin-bottom: var(--v-5); }
+  .hero-sub { margin-top: var(--v-5); font-size: var(--v-t-lg); color: rgb(242 239 233 / .85); max-width: 40ch; text-wrap: pretty; }
+
+  /* ---- корзина отраслей ---------------------------------------------- */
+  .ind-head { max-width: 46rem; }
+  .ind-head .v-lede { margin-top: var(--v-4); max-width: 46ch; }
+  .ind-grid { margin-top: var(--v-7); display: grid; grid-template-columns: repeat(6, 1fr); gap: var(--v-3); min-width: 0; }
+  .tile { position: relative; grid-column: span 2; min-width: 0; width: 100%; min-height: 7.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: var(--v-3); padding: var(--v-4); background: var(--v-surface); border: 1px solid var(--v-hair); border-radius: var(--v-radius); box-shadow: var(--v-e1); text-align: left; transition: transform .16s var(--v-ease-out), border-color .16s var(--v-ease-out); }
+  .tile__name { overflow-wrap: break-word; }
+  .tile:nth-child(5n+1) { grid-column: span 3; }
+  .tile:nth-child(5n+2) { grid-column: span 3; }
+  .tile:hover { transform: translateY(-2px); }
+  .tile__name { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-base); line-height: 1.25; letter-spacing: -.005em; text-wrap: balance; }
+  .tile__add { display: inline-flex; align-items: center; gap: .5em; font-size: var(--v-t-xs); font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--v-ink-soft); }
+  .tile__add::before { content: "+"; display: grid; place-items: center; width: 1.5em; height: 1.5em; border: 1px solid var(--v-hair-strong); border-radius: 50%; font-size: 1.1em; line-height: 1; transition: background .16s var(--v-ease-out), color .16s var(--v-ease-out), border-color .16s var(--v-ease-out); }
+  .tile.is-in { border-color: var(--v-accent); }
+  .tile.is-in .tile__add { color: var(--v-accent); }
+  .tile.is-in .tile__add::before { content: "–"; background: var(--v-accent); border-color: var(--v-accent); color: var(--v-accent-ink); }
+  .cart { position: fixed; left: 50%; bottom: var(--v-4); transform: translate(-50%, 140%); z-index: 32; display: flex; align-items: center; gap: var(--v-4); max-width: calc(100vw - 2 * var(--v-gutter)); padding: var(--v-3) var(--v-3) var(--v-3) var(--v-5); background: #23272e; color: #f2efe9; border-radius: 999px; box-shadow: var(--v-e2); transition: transform .3s var(--v-ease-out); }
+  .cart.is-open { transform: translate(-50%, 0); }
+  .cart__n { font-size: var(--v-t-sm); color: rgb(242 239 233 / .8); white-space: nowrap; }
+  .cart__n b { font-family: var(--v-font-display); color: #f2efe9; }
+
+  /* ---- pin «цена бездействия» ---------------------------------------- */
+  .dead-hint { font-size: var(--v-t-sm); letter-spacing: .12em; text-transform: uppercase; color: rgb(242 239 233 / .55); margin-bottom: var(--v-4); }
+
+  /* ---- куда и как ----------------------------------------------------- */
+  .how { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--v-8); align-items: start; }
+  .how figure { position: sticky; top: var(--v-7); border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e2); }
+  .how .where { display: flex; flex-direction: column; gap: var(--v-6); }
+  .where h3, .steps h3 { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-lg); letter-spacing: -.01em; margin-bottom: var(--v-3); }
+  .where ul { display: flex; flex-direction: column; }
+  .where li { display: flex; gap: var(--v-4); align-items: baseline; padding: var(--v-4) 0; border-top: 1px solid var(--v-hair); font-size: var(--v-t-base); line-height: 1.55; }
+  .where li:last-child { border-bottom: 1px solid var(--v-hair); }
+  .where li::before { content: ""; flex: none; width: .55em; height: .55em; background: var(--v-accent); transform: translateY(-.05em) rotate(45deg); }
+  .steps { margin-top: var(--v-2); }
+  .steps ol { display: grid; grid-template-columns: 1fr 1fr; gap: var(--v-3); margin: 0; padding: 0; list-style: none; counter-reset: step; }
+  .steps li { counter-increment: step; padding: var(--v-4); background: var(--v-surface); border: 1px solid var(--v-hair); border-radius: var(--v-radius); font-size: var(--v-t-base); line-height: 1.5; }
+  .steps li::before { content: counter(step, decimal-leading-zero); display: block; font-family: var(--v-font-display); font-weight: 700; font-size: var(--v-t-sm); color: var(--v-accent); margin-bottom: var(--v-3); font-variant-numeric: tabular-nums; }
+  .how-note { margin-top: var(--v-5); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+
+  /* ---- финал ---------------------------------------------------------- */
+  .final .v-copy { max-width: min(40rem, 88vw); }
+  .final-form { margin-top: var(--v-6); display: flex; flex-direction: column; gap: var(--v-3); }
+  .final-form input, .final-form textarea { font: inherit; color: inherit; background: rgb(242 239 233 / .08); border: 1px solid rgb(242 239 233 / .3); border-radius: var(--v-radius); padding: .9em 1.1em; }
+  .final-form input::placeholder, .final-form textarea::placeholder { color: rgb(242 239 233 / .45); }
+  .final-form input:focus, .final-form textarea:focus { outline: none; border-color: var(--v-accent); }
+  .final-fields { display: grid; grid-template-columns: 1fr 1fr; gap: var(--v-3); }
+  .final-form textarea { resize: vertical; min-height: 5.5em; }
+  .final-chosen { margin-top: var(--v-5); font-size: var(--v-t-sm); color: rgb(242 239 233 / .75); }
+  .final-chosen b { color: #f2efe9; font-weight: 600; }
+  .final-slot { margin-top: var(--v-4); font-size: var(--v-t-xs); color: rgb(242 239 233 / .5); }
+
+  /* ---- телефон -------------------------------------------------------- */
+  @media (max-width: 860px) {
+    .ind-grid { grid-template-columns: 1fr 1fr; }
+    .tile, .tile:nth-child(5n+1), .tile:nth-child(5n+2) { grid-column: span 1; }
+    .tile { min-height: 6.5rem; }
+    .tile__name { font-size: var(--v-t-sm); }
+    .how { grid-template-columns: 1fr; gap: var(--v-6); }
+    .how figure { position: static; }
+    .steps ol { grid-template-columns: 1fr; }
+    .final-fields { grid-template-columns: 1fr; }
+    .cart { width: calc(100vw - 2 * var(--v-gutter)); justify-content: space-between; }
+    .bar__note { display: none; }
+  }
+  @media (hover: none) {
+    .tile:hover { transform: none; }
+  }
+</style>
+</head>
+<body>
+<div class="v-page">
+
+  <!-- 1. hero по ТЗ ------------------------------------------------------ -->
+  <section id="top" data-v-act="pin" data-v-span="2.6" data-v-drift="#191c21">
+    <header class="bar">
+      <a class="bar__mark" href="#top">ВСЕ<small>система торговых электронных площадок</small></a>
+      <span class="bar__note">Единый промышленный интегратор производителей и поставщиков</span>
+    </header>
+    <div data-v-stage>
+      <div class="v-layer" data-v-parallax="-0.25"><img src="assets/hero.webp" srcset="assets/hero-m.webp 860w, assets/hero.webp 1920w" sizes="100vw" alt="Промышленный терминал: стеллажи, кран, паллеты с каталогами" style="width:120%;height:112%;left:-10%;top:-6%;object-fit:cover"></div>
+      <div class="v-scrim v-scrim--lead"></div>
+      <div class="v-copy v-copy--lead">
+        <p class="demo-for">Демо для <b>dbuyanovbarclayru</b> · по заказу «Разработка сайта на Тильде»</p>
+        <p class="hero-tag" data-v-cue="0 0.8 0">Система торговых электронных площадок ВСЕ</p>
+        <h1 class="v-display v-display--lg" data-v-cue="0 0.5 0" data-v-kinetic="lines">Загрузим и разместим каталоги вашей продукции на всех 20+ специализированных площадках</h1>
+        <p class="hero-sub" data-v-cue="0 0.5 0">Мы работаем - вы отдыхаете.</p>
+      </div>
+      <div class="v-copy v-copy--lead">
+        <h2 class="v-display v-display--md" data-v-cue="0.42 0.95" data-v-kinetic="lines">Единый промышленный российский интегратор производителей и поставщиков</h2>
+        <p class="hero-sub" data-v-cue="0.48 0.95">Всё серьёзно: соберите корзину отраслей ниже и отправьте заявку прямо из неё.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. каталог отраслей с корзиной -------------------------------------- -->
+  <section class="v-section" id="industries" data-v-act="flow" data-v-drift="#e7e4dc">
+    <div class="v-wrap">
+      <div class="v-stack ind-head" data-v-in>
+        <h2 class="v-display v-display--md" data-v-kinetic="lines">Соберите в корзину отрасли, где может быть востребована ваша продукция</h2>
+        <p class="v-lede">Просто, безопасно и интересно - как товары с полок в супермаркете. Отправьте заявку на размещение каталогов в систему ВСЕ прямо из корзины.</p>
+      </div>
+      <div class="ind-grid" data-v-in data-v-stagger="40">
+        <button class="tile" type="button" data-industry="Большие машины" data-v-tilt="5"><span class="tile__name">Большие машины</span><span class="tile__add">в корзину</span></button>
+        <button class="tile" type="button" data-industry="Вагоны" data-v-tilt="5"><span class="tile__name">Вагоны</span><span class="tile__add">в корзину</span></button>
+        <button class="tile" type="button" data-industry="Трубоукладчики" data-v-tilt="5"><span class="tile__name">Трубоукладчики</span><span class="tile__add">в корзину</span></button>
+        <button class="tile" type="button" data-industry="Белазы" data-v-tilt="5"><span class="tile__name">Белазы</span><span class="tile__add">в корзину</span></button>
+        <button class="tile" type="button" data-industry="Конвейерное производство" data-v-tilt="5"><span class="tile__name">Конвейерное производство</span><span class="tile__add">в корзину</span></button>
+        <button class="tile" type="button" data-industry="Конвейеры" data-v-tilt="5"><span class="tile__name">Конвейеры</span><span class="tile__add">в корзину</span></button>
+        <button class="tile" type="button" data-industry="Глобальные перевозки" data-v-tilt="5"><span class="tile__name">Глобальные перевозки</span><span class="tile__add">в корзину</span></button>
+        <button class="tile" type="button" data-industry="Контейнеровозы" data-v-tilt="5"><span class="tile__name">Контейнеровозы</span><span class="tile__add">в корзину</span></button>
+        <button class="tile" type="button" data-industry="Газовозы" data-v-tilt="5"><span class="tile__name">Газовозы</span><span class="tile__add">в корзину</span></button>
+        <button class="tile" type="button" data-industry="Лесовозы" data-v-tilt="5"><span class="tile__name">Лесовозы</span><span class="tile__add">в корзину</span></button>
+        <button class="tile" type="button" data-industry="Бензовозы" data-v-tilt="5"><span class="tile__name">Бензовозы</span><span class="tile__add">в корзину</span></button>
+        <button class="tile" type="button" data-industry="Медицина" data-v-tilt="5"><span class="tile__name">Медицина</span><span class="tile__add">в корзину</span></button>
+        <button class="tile" type="button" data-industry="Медтехника" data-v-tilt="5"><span class="tile__name">Медтехника</span><span class="tile__add">в корзину</span></button>
+        <button class="tile" type="button" data-industry="Металлопрокат" data-v-tilt="5"><span class="tile__name">Металлопрокат</span><span class="tile__add">в корзину</span></button>
+        <button class="tile" type="button" data-industry="Электрооборудование" data-v-tilt="5"><span class="tile__name">Электрооборудование</span><span class="tile__add">в корзину</span></button>
+      </div>
+    </div>
+  </section>
+
+  <div class="cart" id="cart" role="status">
+    <span class="cart__n">В корзине <b id="cart-n">0</b> <span id="cart-word">отраслей</span></span>
+    <a class="v-btn" href="#zayavka" data-v-rise="0">Отправить заявку</a>
+  </div>
+
+  <!-- 3. цена бездействия ------------------------------------------------- -->
+  <section data-v-act="pin" data-v-span="2" data-v-drift="#171a1f">
+    <div data-v-stage>
+      <div class="v-layer" data-v-parallax="-0.2"><img src="assets/polki.webp" alt="Пыльный стеллаж с нетронутыми каталогами" style="width:118%;height:110%;left:-9%;top:-5%;object-fit:cover"></div>
+      <div class="v-scrim v-scrim--lead"></div>
+      <div class="v-copy v-copy--lead">
+        <p class="dead-hint" data-v-cue="0 0.8 0">Цена бездействия</p>
+        <h2 class="v-display v-display--md" data-v-cue="0 0.8 0" data-v-kinetic="lines">Каталог, который лежит на полке, не продаёт</h2>
+        <p class="hero-sub" data-v-cue="0.25 0.8 0">Пока его носите по площадкам вручную, закупщики находят тех, кто уже размещён.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. куда попадёт каталог и как это работает --------------------------- -->
+  <section class="v-section" data-v-act="flow" data-v-drift="#e7e4dc">
+    <div class="v-wrap how">
+      <figure data-v-reveal="left" data-v-reveal-at="0.1 0.6">
+        <img src="assets/korobki.webp" alt="Коробки с каталогами на паллете у ворот отгрузки">
+      </figure>
+      <div class="where" data-v-in>
+        <div>
+          <h3>Ваш каталог уедет на все 20+ площадок</h3>
+          <ul>
+            <li>Отраслевые B2B-маркетплейсы промышленной продукции</li>
+            <li>Специализированные электронные торговые площадки</li>
+            <li>Площадки закупок и тендеров для промышленности</li>
+            <li>Каталоги и витрины производителей и поставщиков</li>
+          </ul>
+        </div>
+        <div class="steps">
+          <h3>Как это работает</h3>
+          <ol>
+            <li>Вы присылаете каталог и прайс любым удобным способом</li>
+            <li>Мы готовим карточки под требования каждой площадки</li>
+            <li>Размещаем каталог на всех 20+ площадках системы</li>
+            <li>Заявки покупателей приходят в одно окно - вам остаётся отвечать</li>
+          </ol>
+        </div>
+        <p class="how-note">Полный список площадок и условия размещения: {{список-площадок}} - пришлём при ответе на заявку.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. финал: заявка ------------------------------------------------------ -->
+  <section class="final" id="zayavka" data-v-act="pin" data-v-span="1.6" data-v-drift="#101317">
+    <div data-v-stage>
+      <div class="v-layer" data-v-parallax="-0.2"><img src="assets/final.webp" alt="Логистический хаб ночью: система работает" style="width:118%;height:110%;left:-9%;top:-5%;object-fit:cover"></div>
+      <div class="v-scrim v-scrim--lead"></div>
+      <div class="v-copy v-copy--lead">
+        <h2 class="v-display v-display--md" data-v-cue="0 1 0" data-v-kinetic="lines">Отправьте заявку - каталог начнёт работать на всех площадках</h2>
+        <form class="final-form" data-v-cue="0.15 1 0">
+          <div class="final-fields">
+            <input type="text" name="name" placeholder="Ваше имя" autocomplete="name">
+            <input type="text" name="company" placeholder="Компания" autocomplete="organization">
+          </div>
+          <input type="text" name="contact" placeholder="Телефон или мессенджер" autocomplete="tel">
+          <textarea name="comment" placeholder="Что производите, где смотреть каталог"></textarea>
+          <div><a class="v-btn" href="#" data-v-rise="0" id="send-btn">Отправить заявку</a></div>
+        </form>
+        <p class="final-chosen" data-v-cue="0.2 1 0">В заявку попадут отрасли из корзины: <b id="chosen-list">корзина пока пуста</b></p>
+        <p class="final-slot" data-v-cue="0.2 1 0">Демо: заявки принимаем через {{канал-заявки}}. Сроки и стоимость размещения - {{сроки}}, {{стоимость}}.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="v-grain"></div>
+</div>
+
+<script src="vibe.js"></script>
+<script>
+  Vibe.mount(document.querySelector('.v-page'));
+</script>
+<script>
+  /* Корзина отраслей - фирменный ход демо */
+  (function () {
+    var picked = [];
+    var cart = document.getElementById('cart');
+    var n = document.getElementById('cart-n');
+    var word = document.getElementById('cart-word');
+    var list = document.getElementById('chosen-list');
+    var tiles = document.querySelectorAll('.tile');
+
+    function wordForm(k) {
+      var d = k % 10, h = k % 100;
+      if (d === 1 && h !== 11) return 'отрасль';
+      if (d >= 2 && d <= 4 && (h < 10 || h >= 20)) return 'отрасли';
+      return 'отраслей';
+    }
+    function render() {
+      n.textContent = picked.length;
+      word.textContent = wordForm(picked.length);
+      cart.classList.toggle('is-open', picked.length > 0);
+      list.textContent = picked.length ? picked.join(', ') : 'корзина пока пуста';
+    }
+    tiles.forEach(function (t) {
+      t.addEventListener('click', function () {
+        var name = t.getAttribute('data-industry');
+        var i = picked.indexOf(name);
+        if (i >= 0) { picked.splice(i, 1); t.classList.remove('is-in'); }
+        else { picked.push(name); t.classList.add('is-in'); }
+        render();
+      });
+    });
+    render();
+  })();
+</script>
+</body>
+</html>
