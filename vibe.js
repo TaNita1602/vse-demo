@@ -250,7 +250,7 @@
   }
   function fmt(n, dec, sep) {
     var s = n.toFixed(dec);
-    if (sep) { var parts = s.split("."); parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, " "); s = parts.join(","); }
+    if (sep) { var parts = s.split("."); parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, " "); s = parts.join(","); }
     else if (dec) s = s.replace(".", ",");
     return s;
   }
@@ -259,8 +259,8 @@
     if (!els.length) return;
     var run = function (el) {
       var a = el.getAttribute("data-v-count").trim().split(/\s+/);
-      var raw = a[a.length - 1], sep = /[\s ]/.test(raw) || raw.length > 4;
-      var to = parseFloat(raw.replace(/[\s ]/g, "").replace(",", ".")), from = a.length > 1 ? parseFloat(a[0]) : 0;
+      var raw = a[a.length - 1], sep = /[\s ]/.test(raw) || raw.length > 4;
+      var to = parseFloat(raw.replace(/[\s ]/g, "").replace(",", ".")), from = a.length > 1 ? parseFloat(a[0]) : 0;
       var dec = (raw.split(/[.,]/)[1] || "").length;
       var ms = num(el.getAttribute("data-v-count-ms"), 1400);
       el.style.fontVariantNumeric = "tabular-nums";
